@@ -1,0 +1,7 @@
+toilet_ownership_typology,Daily,Not Applicable (Demolished),Not Applicable (No ESI Toilet; Has Own),Not Applicable (No Toilet),Not Used,Not Used (Drainage Problem),Not Used (ESI) / Regular (Own),Regular,All
+ESI + Personal Toilet,0,0,0,0,1,0,1,3,5
+ESI Toilet Demolished,0,1,0,0,0,0,0,0,1
+ESI Toilet Only,26,0,0,0,2,1,0,10,39
+No Toilet Facility,0,0,0,1,0,0,0,0,1
+Personal / Non-ESI Toilet Only,3,0,1,0,0,0,0,2,6
+All,29,1,1,1,3,1,1,15,52

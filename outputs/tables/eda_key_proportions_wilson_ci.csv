@@ -1,0 +1,18 @@
+indicator,count,denominator_n,percentage,wilson_95_ci_low,wilson_95_ci_high
+Has any ESI Sughad toilet (incl. 1 demolished),45,52,86.5,74.7,93.3
+Has intact ESI Sughad toilet,44,52,84.6,72.5,92.0
+Has any functional toilet (ESI or personal),50,52,96.2,87.0,98.9
+Regular/daily use among intact ESI owners,39,44,88.6,76.0,95.0
+Regular/daily use among all ESI-assigned (incl. demolished),39,45,86.7,73.8,93.7
+Manual tank-filling water dependency (all respondents),12,52,23.1,13.7,36.1
+Manual tank-filling water dependency (valid water responses),12,47,25.5,15.3,39.5
+Leakage issue mentioned (terrace/tank),12,52,23.1,13.7,36.1
+Drainage or pit/septic issue mentioned,9,52,17.3,9.4,29.7
+Maintenance attributed specifically to female members (valid responses),27,44,61.4,46.6,74.3
+Women & girls feel safer (of applicable),47,50,94.0,83.8,97.9
+"Cleanliness improved (incl. caveated yes, of applicable)",48,50,96.0,86.5,98.9
+Open defecation reduced/stopped (of applicable),46,50,92.0,81.2,96.8
+"Children fall sick less often (self-reported, of applicable)",46,50,92.0,81.2,96.8
+Pregnant/elderly difficulties reduced (of applicable),46,50,92.0,81.2,96.8
+Reported 5-disease reduction list (of applicable),30,51,58.8,45.2,71.2
+Before toilets: Open defecation (of valid baseline),46,51,90.2,79.0,95.7

@@ -1,0 +1,5 @@
+enumerator_coding_pattern,Not Applicable,Reported Multi-Disease Reduction (All 5 Listed),Unaware / Not Known,All
+Pattern A ('Daily' / 5-Disease List),0,29,0,29
+Pattern B ('Regular' / 'Not knowing'),0,0,16,16
+Pattern C (Non-Use / Sentinel / Other),1,1,5,7
+All,1,30,21,52

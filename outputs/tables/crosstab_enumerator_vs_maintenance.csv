@@ -1,0 +1,5 @@
+enumerator_coding_pattern,Ambiguous / Unclear,Female Household Members,Household / Family Members (Unspecified Gender),Not Applicable,All
+Pattern A ('Daily' / 5-Disease List),3,26,0,0,29
+Pattern B ('Regular' / 'Not knowing'),0,0,16,0,16
+Pattern C (Non-Use / Sentinel / Other),3,1,1,2,7
+All,6,27,17,2,52
