@@ -1,0 +1,313 @@
+﻿col_index,trimmed_column_name,raw_trimmed_value,count,pct_of_total
+1,Timestamp,[REDACTED PII — Unique Values Suppressed],52,100.0
+2,Name of respondent,[REDACTED PII — Unique Values Suppressed],52,100.0
+3,Age,60,4,7.69
+3,Age,45,4,7.69
+3,Age,70,4,7.69
+3,Age,44,3,5.77
+3,Age,50,3,5.77
+3,Age,30,3,5.77
+3,Age,52,3,5.77
+3,Age,28,3,5.77
+3,Age,65,2,3.85
+3,Age,80,2,3.85
+3,Age,40,2,3.85
+3,Age,47,2,3.85
+3,Age,35,2,3.85
+3,Age,42,1,1.92
+3,Age,57,1,1.92
+3,Age,34,1,1.92
+3,Age,75,1,1.92
+3,Age,68,1,1.92
+3,Age,55,1,1.92
+3,Age,66,1,1.92
+3,Age,78,1,1.92
+3,Age,76,1,1.92
+3,Age,53,1,1.92
+3,Age,49,1,1.92
+3,Age,62,1,1.92
+3,Age,25,1,1.92
+3,Age,51,1,1.92
+3,Age,21,1,1.92
+4,Gender,Male,28,53.85
+4,Gender,Female,24,46.15
+5,Occupation,Farmer,10,19.23
+5,Occupation,Farming,8,15.38
+5,Occupation,Housewife,8,15.38
+5,Occupation,Retirement,7,13.46
+5,Occupation,House work,7,13.46
+5,Occupation,Vet,1,1.92
+5,Occupation,House wife,1,1.92
+5,Occupation,Retirement tailor,1,1.92
+5,Occupation,Farming and housework,1,1.92
+5,Occupation,Framer,1,1.92
+5,Occupation,Frmer,1,1.92
+5,Occupation,Postmaster,1,1.92
+5,Occupation,Business,1,1.92
+5,Occupation,Barber,1,1.92
+5,Occupation,Laberwork,1,1.92
+5,Occupation,Housewife farmer,1,1.92
+5,Occupation,Studying,1,1.92
+6,Household size (No of people in the house),5,11,21.15
+6,Household size (No of people in the house),4,8,15.38
+6,Household size (No of people in the house),6,8,15.38
+6,Household size (No of people in the house),3,6,11.54
+6,Household size (No of people in the house),7,5,9.62
+6,Household size (No of people in the house),9,3,5.77
+6,Household size (No of people in the house),1,3,5.77
+6,Household size (No of people in the house),2,3,5.77
+6,Household size (No of people in the house),8,2,3.85
+6,Household size (No of people in the house),12,2,3.85
+6,Household size (No of people in the house),10,1,1.92
+7,Area/ Faliya,Khalavada,16,30.77
+7,Area/ Faliya,Vachli fadi,8,15.38
+7,Area/ Faliya,Behind school,4,7.69
+7,Area/ Faliya,Khalvada,3,5.77
+7,Area/ Faliya,Wadia wash,3,5.77
+7,Area/ Faliya,Motu gaam,2,3.85
+7,Area/ Faliya,Khulvada,1,1.92
+7,Area/ Faliya,Darbar ghar,1,1.92
+7,Area/ Faliya,Kalvada,1,1.92
+7,Area/ Faliya,Darji vadi,1,1.92
+7,Area/ Faliya,Darji fadi,1,1.92
+7,Area/ Faliya,Khalwad,1,1.92
+7,Area/ Faliya,Pepri walo fariyo,1,1.92
+7,Area/ Faliya,Pepri wali fadi,1,1.92
+7,Area/ Faliya,Pepri wala fariya,1,1.92
+7,Area/ Faliya,Pepri fari,1,1.92
+7,Area/ Faliya,Darbar  gad,1,1.92
+7,Area/ Faliya,Vachli fari,1,1.92
+7,Area/ Faliya,Behind school coat,1,1.92
+7,Area/ Faliya,Brahmn wadi,1,1.92
+7,Area/ Faliya,Ainya awas jonanyo mata temple,1,1.92
+7,Area/ Faliya,Bagicho,1,1.92
+8,Do you have one of the new washrooms built by ESI Sughad (with Treat Solutions)?,Yes,39,75.0
+8,Do you have one of the new washrooms built by ESI Sughad (with Treat Solutions)?,No,7,13.46
+8,Do you have one of the new washrooms built by ESI Sughad (with Treat Solutions)?,"Yes,but They also have there own",1,1.92
+8,Do you have one of the new washrooms built by ESI Sughad (with Treat Solutions)?,"Yes,and also have there own",1,1.92
+8,Do you have one of the new washrooms built by ESI Sughad (with Treat Solutions)?,"Yes,but they have their own",1,1.92
+8,Do you have one of the new washrooms built by ESI Sughad (with Treat Solutions)?,Yes but demolished,1,1.92
+8,Do you have one of the new washrooms built by ESI Sughad (with Treat Solutions)?,Yes and they have there own,1,1.92
+8,Do you have one of the new washrooms built by ESI Sughad (with Treat Solutions)?,"Yes , but they have there own",1,1.92
+9,How many people use the new washroom in your household?,All,41,78.85
+9,How many people use the new washroom in your household?,Not used,2,3.85
+9,How many people use the new washroom in your household?,Not there,2,3.85
+9,How many people use the new washroom in your household?,9,1,1.92
+9,How many people use the new washroom in your household?,Everyone,1,1.92
+9,How many people use the new washroom in your household?,Not one,1,1.92
+9,How many people use the new washroom in your household?,No used,1,1.92
+9,How many people use the new washroom in your household?,Yes,1,1.92
+9,How many people use the new washroom in your household?,No one because they have their own,1,1.92
+9,How many people use the new washroom in your household?,None,1,1.92
+10,How often is the washroom used?,Daily,29,55.77
+10,How often is the washroom used?,Regular,16,30.77
+10,How often is the washroom used?,Not used,4,7.69
+10,How often is the washroom used?,Not there,1,1.92
+10,How often is the washroom used?,Drainage problem,1,1.92
+10,How often is the washroom used?,None,1,1.92
+11,"If not used regularly, what are the reasons?",Regularly,25,48.08
+11,"If not used regularly, what are the reasons?",Used regular,11,21.15
+11,"If not used regularly, what are the reasons?",Used regularly,2,3.85
+11,"If not used regularly, what are the reasons?",Use regularly,1,1.92
+11,"If not used regularly, what are the reasons?",Used daily,1,1.92
+11,"If not used regularly, what are the reasons?",Because they have there own,1,1.92
+11,"If not used regularly, what are the reasons?",not,1,1.92
+11,"If not used regularly, what are the reasons?",They use regular,1,1.92
+11,"If not used regularly, what are the reasons?",Regular,1,1.92
+11,"If not used regularly, what are the reasons?",Use regular,1,1.92
+11,"If not used regularly, what are the reasons?",Drainage issues,1,1.92
+11,"If not used regularly, what are the reasons?",Drainage problem,1,1.92
+11,"If not used regularly, what are the reasons?",Many issues,1,1.92
+11,"If not used regularly, what are the reasons?",Demolished,1,1.92
+11,"If not used regularly, what are the reasons?",Used,1,1.92
+11,"If not used regularly, what are the reasons?",Usedregular,1,1.92
+11,"If not used regularly, what are the reasons?",Not there doesn't exist,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Yes,34,65.38
+12,"Is the washroom accessible for elderly, children, and women?",No,2,3.85
+12,"Is the washroom accessible for elderly, children, and women?",All in washroom,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Elderly can't access,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Accessible,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Good accessible,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Not,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Not accessible knee pain,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Yes good accessible,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Yes kinda,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Don't know,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Yes accessible,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",No problem good accessible,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",All good no issues,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",No drainage issues,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Drainage problem,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Yes accessible no problem,1,1.92
+12,"Is the washroom accessible for elderly, children, and women?",Demolished,1,1.92
+13,"Before toilets were built, where did family members defecate?",Open Defecation,45,86.54
+13,"Before toilets were built, where did family members defecate?",Their own,3,5.77
+13,"Before toilets were built, where did family members defecate?",Had washrooms,1,1.92
+13,"Before toilets were built, where did family members defecate?",Not,1,1.92
+13,"Before toilets were built, where did family members defecate?",Own,1,1.92
+13,"Before toilets were built, where did family members defecate?",Now also open defecation because of drainage issues,1,1.92
+14,"Has the cleanliness around your home/village improved?  If yes, in what ways?",Yes,43,82.69
+14,"Has the cleanliness around your home/village improved?  If yes, in what ways?",Yes village is now cleaned,1,1.92
+14,"Has the cleanliness around your home/village improved?  If yes, in what ways?",No,1,1.92
+14,"Has the cleanliness around your home/village improved?  If yes, in what ways?",Not,1,1.92
+14,"Has the cleanliness around your home/village improved?  If yes, in what ways?",Yes but drainage issues,1,1.92
+14,"Has the cleanliness around your home/village improved?  If yes, in what ways?",Drainage problem,1,1.92
+14,"Has the cleanliness around your home/village improved?  If yes, in what ways?",Yes but due to issues it is not in used,1,1.92
+14,"Has the cleanliness around your home/village improved?  If yes, in what ways?",Yes have to not go outside so area is cleaned,1,1.92
+14,"Has the cleanliness around your home/village improved?  If yes, in what ways?",Demolished,1,1.92
+14,"Has the cleanliness around your home/village improved?  If yes, in what ways?","Yes,",1,1.92
+15,Have any of the following diseases reduced after toilet construction?  If not aware then choose other,"Diarrhoea, Typhoid, Intestinal worms, Skin infections, Dengue/ malaria",30,57.69
+15,Have any of the following diseases reduced after toilet construction?  If not aware then choose other,Not knowing,17,32.69
+15,Have any of the following diseases reduced after toilet construction?  If not aware then choose other,Not,3,5.77
+15,Have any of the following diseases reduced after toilet construction?  If not aware then choose other,"Not, known",1,1.92
+15,Have any of the following diseases reduced after toilet construction?  If not aware then choose other,Not know,1,1.92
+16,Do children fall sick less often now?,Yes,45,86.54
+16,Do children fall sick less often now?,Not,2,3.85
+16,Do children fall sick less often now?,Yess now not often,1,1.92
+16,Do children fall sick less often now?,Less often,1,1.92
+16,Do children fall sick less often now?,No drainage issues,1,1.92
+16,Do children fall sick less often now?,Drainage problem,1,1.92
+16,Do children fall sick less often now?,Not in used,1,1.92
+17,"For pregnant women or elderly, has using the new toilet reduced difficulties?",Yes,45,86.54
+17,"For pregnant women or elderly, has using the new toilet reduced difficulties?",Not,2,3.85
+17,"For pregnant women or elderly, has using the new toilet reduced difficulties?",Yes sometimes,1,1.92
+17,"For pregnant women or elderly, has using the new toilet reduced difficulties?",No drainage issues,1,1.92
+17,"For pregnant women or elderly, has using the new toilet reduced difficulties?",Drainage problem,1,1.92
+17,"For pregnant women or elderly, has using the new toilet reduced difficulties?",Not in used,1,1.92
+17,"For pregnant women or elderly, has using the new toilet reduced difficulties?",No it is demolished,1,1.92
+18,Do you have regular water supply for the toilet?,Yes,34,65.38
+18,Do you have regular water supply for the toilet?,Yes have to fill water,3,5.77
+18,Do you have regular water supply for the toilet?,"Yes , have to fill water tank",2,3.85
+18,Do you have regular water supply for the toilet?,"Yes,have to fill water in tank,not connected to main water supply",1,1.92
+18,Do you have regular water supply for the toilet?,"Yes,have to fill tank ,not connected to main supply",1,1.92
+18,Do you have regular water supply for the toilet?,"Yes,have to fill tank .",1,1.92
+18,Do you have regular water supply for the toilet?,"Yes ,",1,1.92
+18,Do you have regular water supply for the toilet?,Not there,1,1.92
+18,Do you have regular water supply for the toilet?,"Yes ,but have to fill tank.",1,1.92
+18,Do you have regular water supply for the toilet?,"Yes, have to fill water tank ,",1,1.92
+18,Do you have regular water supply for the toilet?,"Yes,have to fill tank",1,1.92
+18,Do you have regular water supply for the toilet?,"Yes , have to fill tank",1,1.92
+18,Do you have regular water supply for the toilet?,No drainage issues,1,1.92
+18,Do you have regular water supply for the toilet?,Drainage problem,1,1.92
+18,Do you have regular water supply for the toilet?,Not in use,1,1.92
+18,Do you have regular water supply for the toilet?,Demolished,1,1.92
+19,Who mainly maintains/cleans the toilet?,Female,19,36.54
+19,Who mainly maintains/cleans the toilet?,House member,8,15.38
+19,Who mainly maintains/cleans the toilet?,Female themselves,4,7.69
+19,Who mainly maintains/cleans the toilet?,Household people,3,5.77
+19,Who mainly maintains/cleans the toilet?,Yes,3,5.77
+19,Who mainly maintains/cleans the toilet?,Themselves female,3,5.77
+19,Who mainly maintains/cleans the toilet?,House people,2,3.85
+19,Who mainly maintains/cleans the toilet?,Household,1,1.92
+19,Who mainly maintains/cleans the toilet?,Fenale,1,1.92
+19,Who mainly maintains/cleans the toilet?,Households people,1,1.92
+19,Who mainly maintains/cleans the toilet?,Not there,1,1.92
+19,Who mainly maintains/cleans the toilet?,Family members,1,1.92
+19,Who mainly maintains/cleans the toilet?,Hoses members,1,1.92
+19,Who mainly maintains/cleans the toilet?,No drainage issu,1,1.92
+19,Who mainly maintains/cleans the toilet?,Drainage problem,1,1.92
+19,Who mainly maintains/cleans the toilet?,Not in use,1,1.92
+19,Who mainly maintains/cleans the toilet?,Demolished,1,1.92
+20,What is the current condition of the toilet?,Good,36,69.23
+20,What is the current condition of the toilet?,Goood,4,7.69
+20,What is the current condition of the toilet?,Well and good,1,1.92
+20,What is the current condition of the toilet?,"Well, good",1,1.92
+20,What is the current condition of the toilet?,Not good due to drainage issues,1,1.92
+20,What is the current condition of the toilet?,Not there,1,1.92
+20,What is the current condition of the toilet?,Not good old 10 years,1,1.92
+20,What is the current condition of the toilet?,"Good,but tiles issu and door issue",1,1.92
+20,What is the current condition of the toilet?,All good,1,1.92
+20,What is the current condition of the toilet?,Not good drainage issues,1,1.92
+20,What is the current condition of the toilet?,Drainage problem,1,1.92
+20,What is the current condition of the toilet?,Not in use,1,1.92
+20,What is the current condition of the toilet?,Demolished,1,1.92
+20,What is the current condition of the toilet?,Not good,1,1.92
+21,Do women and girls feel safer using the toilet compared to open areas?,Yes,46,88.46
+21,Do women and girls feel safer using the toilet compared to open areas?,Yess,1,1.92
+21,Do women and girls feel safer using the toilet compared to open areas?,Not there,1,1.92
+21,Do women and girls feel safer using the toilet compared to open areas?,No drainage issues,1,1.92
+21,Do women and girls feel safer using the toilet compared to open areas?,Drainage problem,1,1.92
+21,Do women and girls feel safer using the toilet compared to open areas?,Not in use,1,1.92
+21,Do women and girls feel safer using the toilet compared to open areas?,Demolished but they prefer toilet,1,1.92
+22,Has open defecation reduced or stopped in your family?  If yes how much?,Yes,37,71.15
+22,Has open defecation reduced or stopped in your family?  If yes how much?,Yes stopped,2,3.85
+22,Has open defecation reduced or stopped in your family?  If yes how much?,Yes completely,2,3.85
+22,Has open defecation reduced or stopped in your family?  If yes how much?,"Yes , completely",1,1.92
+22,Has open defecation reduced or stopped in your family?  If yes how much?,"Yes,completly",1,1.92
+22,Has open defecation reduced or stopped in your family?  If yes how much?,Stopped,1,1.92
+22,Has open defecation reduced or stopped in your family?  If yes how much?,Not there,1,1.92
+22,Has open defecation reduced or stopped in your family?  If yes how much?,"Yes , complete stopped",1,1.92
+22,Has open defecation reduced or stopped in your family?  If yes how much?,No drainage issues,1,1.92
+22,Has open defecation reduced or stopped in your family?  If yes how much?,Drainage issues,1,1.92
+22,Has open defecation reduced or stopped in your family?  If yes how much?,Stopped yes,1,1.92
+22,Has open defecation reduced or stopped in your family?  If yes how much?,Not in use,1,1.92
+22,Has open defecation reduced or stopped in your family?  If yes how much?,No,1,1.92
+22,Has open defecation reduced or stopped in your family?  If yes how much?,"Yes ,so much",1,1.92
+23,Do you now prefer using the toilet over going outside?,Yes,25,48.08
+23,Do you now prefer using the toilet over going outside?,Yes toilets,16,30.77
+23,Do you now prefer using the toilet over going outside?,Toilet,1,1.92
+23,Do you now prefer using the toilet over going outside?,Toilets,1,1.92
+23,Do you now prefer using the toilet over going outside?,Yes toilet,1,1.92
+23,Do you now prefer using the toilet over going outside?,Not there,1,1.92
+23,Do you now prefer using the toilet over going outside?,No,1,1.92
+23,Do you now prefer using the toilet over going outside?,Yes but drainage issues,1,1.92
+23,Do you now prefer using the toilet over going outside?,Drainage problem,1,1.92
+23,Do you now prefer using the toilet over going outside?,Toilet yes,1,1.92
+23,Do you now prefer using the toilet over going outside?,Not in use,1,1.92
+23,Do you now prefer using the toilet over going outside?,Yes they need but it is demolished,1,1.92
+23,Do you now prefer using the toilet over going outside?,Yes toilets yes,1,1.92
+24,Would you encourage neighbours to use toilets regularly?,Yes,46,88.46
+24,Would you encourage neighbours to use toilets regularly?,Not there,1,1.92
+24,Would you encourage neighbours to use toilets regularly?,Yess,1,1.92
+24,Would you encourage neighbours to use toilets regularly?,No,1,1.92
+24,Would you encourage neighbours to use toilets regularly?,No drainage issues,1,1.92
+24,Would you encourage neighbours to use toilets regularly?,Not in use,1,1.92
+24,Would you encourage neighbours to use toilets regularly?,Yes demolished,1,1.92
+25,What improvements does the toilet need?,None,18,34.62
+25,What improvements does the toilet need?,Water connection or supply,10,19.23
+25,What improvements does the toilet need?,No,3,5.77
+25,What improvements does the toilet need?,Taps,2,3.85
+25,What improvements does the toilet need?,Pit/septic tank issue,2,3.85
+25,What improvements does the toilet need?,Tap inside,1,1.92
+25,What improvements does the toilet need?,"Taps, western toilets, water tanks",1,1.92
+25,What improvements does the toilet need?,"Water connection or supply, Cleaning support, Ligthing, Door/lock repair, Pit/septic tank issue, Ventilation/smell",1,1.92
+25,What improvements does the toilet need?,All good,1,1.92
+25,What improvements does the toilet need?,Complete good,1,1.92
+25,What improvements does the toilet need?,Taps required,1,1.92
+25,What improvements does the toilet need?,"Water connection or supply, Door/lock repair",1,1.92
+25,What improvements does the toilet need?,Nothing,1,1.92
+25,What improvements does the toilet need?,"Water connection or supply, Door/lock repair, Pit/septic tank issue, Ventilation/smell",1,1.92
+25,What improvements does the toilet need?,Western toilet required,1,1.92
+25,What improvements does the toilet need?,Demolished,1,1.92
+25,What improvements does the toilet need?,No issues,1,1.92
+25,What improvements does the toilet need?,"Water connection or supply, Tiles are broken",1,1.92
+25,What improvements does the toilet need?,Western toilet needed,1,1.92
+25,What improvements does the toilet need?,Cleaning support,1,1.92
+25,What improvements does the toilet need?,"Water connection or supply, Pit/septic tank issue",1,1.92
+25,What improvements does the toilet need?,Taps inside,1,1.92
+26,Overall satisfaction with ESI Sughad’s toilet facility,5,29,55.77
+26,Overall satisfaction with ESI Sughad’s toilet facility,4,16,30.77
+26,Overall satisfaction with ESI Sughad’s toilet facility,3,4,7.69
+26,Overall satisfaction with ESI Sughad’s toilet facility,1,2,3.85
+26,Overall satisfaction with ESI Sughad’s toilet facility,2,1,1.92
+27,Additional comments or suggestions,Terrace lickege problem,1,1.92
+27,Additional comments or suggestions,Water lickege from terrace,1,1.92
+27,Additional comments or suggestions,Western toilet required,1,1.92
+27,Additional comments or suggestions,"Water tank,water lickeg terrace",1,1.92
+27,Additional comments or suggestions,Bathroom,1,1.92
+27,Additional comments or suggestions,"Drainage problem,lickege problem",1,1.92
+27,Additional comments or suggestions,"Open defecation,they have to go at night for washroom , they don't have washroom in there house , have to go far from home ,",1,1.92
+27,Additional comments or suggestions,Water tank linkage and terrace likage,1,1.92
+27,Additional comments or suggestions,Water lickege,1,1.92
+27,Additional comments or suggestions,"Door issue, tiles issue, water lickege , have to fill water tank",1,1.92
+27,Additional comments or suggestions,"They face problem of drainage,terrace linkage",1,1.92
+27,Additional comments or suggestions,"Terrace linkage, drainage problem",1,1.92
+27,Additional comments or suggestions,Terrace lickage,1,1.92
+27,Additional comments or suggestions,"Drainage problem,terrace lickage",1,1.92
+27,Additional comments or suggestions,Drainage problem,1,1.92
+27,Additional comments or suggestions,Many issues toilet in broken and not in use,1,1.92
+27,Additional comments or suggestions,Demolished,1,1.92
+27,Additional comments or suggestions,They have there own institution toilet has drainage problem,1,1.92
+27,Additional comments or suggestions,Tiles are broken water lickage,1,1.92
+27,Additional comments or suggestions,"They have there on toilet , institut toilet has drainage problem",1,1.92
+27,Additional comments or suggestions,Personal toilet,1,1.92
