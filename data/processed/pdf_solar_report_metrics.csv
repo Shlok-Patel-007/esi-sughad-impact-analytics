@@ -1,0 +1,47 @@
+﻿domain,geography,metric,value,unit_or_denominator,pdf_page_ref,notes_or_discrepancy
+Village Profile,Bhanpur,Total houses in village,335.0,houses,"p. 3, 5","Approx. 1,800 residents"
+Village Profile,Sankapura,Total houses / active houses,108.0,houses (40 active),"p. 3, 4, 7",Approx. 200 residents; depopulated due to urban migration
+Survey Coverage,Bhanpur,Surveyed households,45.0,households (13.4% of 335),"p. 3, 4 (Table 1)",MOE +/-7% at 95% confidence
+Survey Coverage,Sankapura,Surveyed households,25.0,households (62.5% of 40 active),"p. 3, 4 (Table 1)",MOE +/-5% at 95% confidence; combined 70/443 = 15.8%
+Adoption Status,Bhanpur,Houses installed (completed),95.0,houses (28.4% of 335),p. 10-11 (Table 1),Vendor: Adani Solar 3 kW monocrystalline
+Adoption Status,Sankapura,Houses installed (completed),10.0,houses (25.0% of 40 active),p. 10-11 (Table 1),Slower early adoption
+Adoption Status,Combined,Houses installed (completed),105.0,houses (23.7% of 443),p. 11 (Table 1),30.4% of 345 interested households
+Adoption Status,Combined,Awaiting installation (pipeline),200.0,houses (45.1% of 443),p. 11 (Table 1),"Bhanpur 180, Sankapura 20"
+Adoption Status,Combined,Interested total,345.0,houses (77.9% of 443),p. 11 (Table 1),"Bhanpur 310 (92.5%), Sankapura 35 (87.5% of active); p.23 states 91.4% overall"
+Adoption Status,Combined,Resistant / declined,30.0,houses (6.8% of 443),p. 11 (Table 1),"Bhanpur 25 (7.5%), Sankapura 5 (12.5% of active)"
+Cost Model,Combined,Total system cost (Adani Solar 3 kW),95000.0,INR,p. 9 (4.2),"vs Waaree Rs 85,000, Tata Power Rs 1,05,000"
+Cost Model,Combined,Government subsidy,78000.0,INR (82.1% of base cost),p. 9-10 (4.2),"Internal anomaly: Rs 78,000 + Rs 50,000 > Rs 95,000"
+Cost Model,Combined,Household contribution (upfront),50000.0,INR,p. 9-10 (4.2),"Text p.10 calls this 47.4%, though 50k/95k = 52.6%"
+Cost Model,Combined,Net metering installation (donor-covered),3000.0,INR,p. 9-10 (4.2),"Negotiated down from Rs 5,000"
+Financial Impact,Combined,Average monthly bill before solar,1000.0,INR/month,p. 11 (Table 2),Based on 150-200 units/month
+Financial Impact,Combined,Expected monthly bill after solar,500.0,INR/month,p. 11 (Table 2),Projected 40-50% reduction
+Financial Impact,Combined,Projected annual savings per household,6000.0,INR/year,p. 12 (Table 2),ROI period reported as 4-6 years
+Financial Impact,Combined (105 HH),Extrapolated annual savings (installed),630000.0,INR/year,p. 12 (5.2),"Rs 6,000 x 105 installed households"
+Financial Impact,Combined (345 HH),Projected annual savings (interested),2070000.0,INR/year,p. 12 (5.2),"25-yr projected savings Rs 5,17,50,000+"
+Environmental Impact,Combined (105 HH),Estimated annual CO2 reduction (solar),141.75,tons/year (126-157.5 range; p.13 cites 150+),p. 12-13 (Table 3),1.2-1.5 tons/HH/yr; midpoint 141.75
+Environmental Impact,Combined (345 HH),Projected annual CO2 reduction (solar),465.75,tons/year (414-517.5 range; p.13 cites 450+),p. 12-13 (Table 3),25-yr renewable generation 1.26 million kWh
+Environmental Impact,Sankapura,Trees planted & annual CO2 sequestration,10000.0,trees (75+ tons CO2/yr),"p. 7-8, 13",Combined w/ solar = 525+ tons CO2/yr projected; Rs 25k-50k carbon credit potential
+Environmental Impact,Combined,Thermal power water conservation,1500000.0,liters/year,p. 13,Based on 3-4 liters/kWh thermal water offset
+Energy Quality (n=70),Combined,Better reliability during grid outages,42.0,households (60.0%),p. 14 (Table 4),Self-reported by surveyed households
+Energy Quality (n=70),Combined,Fewer voltage fluctuations,38.0,households (54.3%),p. 14 (Table 4),Self-reported
+Energy Quality (n=70),Combined,Reduced nighttime power issues,35.0,households (50.0%),p. 14 (Table 4),Self-reported
+Energy Quality (n=70),Combined,Consistent power for studying (students),31.0,households (44.3%),p. 15 (Table 4),Self-reported
+Energy Quality (n=70),Combined,Improved appliance safety,28.0,households (40.0%),p. 15 (Table 4),Self-reported
+Community Attitude (n=70),Combined,Supportive toward solar initiative,48.0,households (68.6%),p. 15-16 (Table 6),"Bhanpur 30, Sankapura 18; Abstract p.1 says '65%'"
+Community Attitude (n=70),Combined,Neutral / undecided,15.0,households (21.4%),p. 15-16 (Table 6),"Bhanpur 10, Sankapura 5"
+Community Attitude (n=70),Combined,Resistant / opposed,7.0,households (10.0%),p. 15-16 (Table 6),"Bhanpur 5, Sankapura 2"
+Satisfaction (n=44 installed),Combined,Mean satisfaction score (1-5),4.32,score / 5.00,p. 17 (Table 8),"5=23 (52.3%), 4=14 (31.8%), 3=5 (11.4%), 2=2 (4.5%)"
+Maintenance (n=70),Combined,Confident in basic maintenance,68.0,% of households,p. 22 (8.2),32% request training; 34% aware of toll-free helpline
+Technical Challenges (n=70),Combined,Terrace space limitations,6.0,households (8.6%),p. 18 (Table 9),Primarily older homes in Bhanpur
+Technical Challenges (n=70),Combined,Panel authenticity doubts,4.0,households (5.7%),p. 18 (Table 9),Primarily in Sankapura (p.21 Table 11 notes 8%)
+Technical Challenges (n=70),Combined,Meter quality concerns,3.0,households (4.3%),p. 18 (Table 9),Suspected second-hand/refurbished meters
+Technical Challenges (n=70),Combined,Layout change requests,3.0,households (4.3%),p. 18 (Table 9),Water tanks / antennas / terrace usability
+Technical Challenges (n=70),Combined,Wiring / connection issues,2.0,households (2.9%),p. 18 (Table 9),Medium severity
+Financial & Trust Barriers (n=70),Combined,Fear of installation delays,12.0,households (17.1%),p. 19 (Table 10),Linked to defective truck shipment & team capacity
+Financial & Trust Barriers (n=70),Combined,"Hesitation in Rs 50,000 payment",9.0,households (12.9%),p. 19 (Table 10),Upfront lump sum vs Rs 1.2L-2.5L farm income
+Financial & Trust Barriers (n=70),Combined,Political distrust,5.0,households (7.1%),p. 19-20 (Table 10),Opposition party affiliation / credit perception
+Financial & Trust Barriers (n=70),Combined,Rumors of duplicate benefit claims,4.0,households (5.7%),p. 19-20 (Table 10),Disinformation regarding free/double subsidies
+Community Requests (n=70),Combined,Financial flexibility (installments),24.3,% of surveyed,p. 16 (6.3),~17 households
+Community Requests (n=70),Combined,Improved schedule communication,24.3,% of surveyed,p. 16 (6.3),~17 households
+Community Requests (n=70),Combined,Adani authenticity certificates,21.4,% of surveyed,p. 16 (6.3),~15 households
+Community Requests (n=70),Combined,Technical & maintenance support,15.7,% of surveyed,p. 16 (6.3),~11 households

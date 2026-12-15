@@ -1,0 +1,29 @@
+﻿domain,indicator,pdf_reported_value,pdf_page_ref,extrapolation_or_notes,comparison_with_primary_n52
+Demographics,Age range,21-80 years,"p. 4, 17","Mean 52.4, Median 52.0, SD 16.2","Matches SRC-01 range (21-80; mean 51.12, med 50.0)"
+Demographics,Gender: Male / Female,78 M (52.0%) / 72 F (48.0%),p. 5 (Table 1),n=150,SRC-01: 28 M (53.8%) / 24 F (46.2%)
+Access & Usage,Households with ESI/TTEC toilets,142 / 150 (94.7%),p. 6 (Table 2),Extrapolated: 478 / 505,SRC-01: 45/52 (86.5% incl. 1 demolished) or 44/52 (84.6% intact)
+Access & Usage,Regular toilet usage (daily/regular),138 / 150 (92.1%),p. 6 (Table 2),"Extrapolated: 465 / 505 (82% daily, 10% regular)",SRC-01: 39/44 (88.6% intact ESI) or 44/50 (88.0% any functional)
+Access & Usage,All household members use toilet,136 / 150 (90.7%),p. 6 (Table 2),Extrapolated: 458 / 505,SRC-01: 43/50 functional or 38/44 intact ESI
+Access & Usage,Toilet not used regularly,12 / 150 (7.9% reported; 12/150=8.0%),p. 6 (Table 2),Extrapolated: 40 / 505,SRC-01: 5/44 intact ESI non-users (11.4%) + 1 demolished
+Health Perceptions,Reduced diarrhoea cases (self-reported),108 / 150 (72.1%),p. 6 (Table 3),Extrapolated: 364 / 505,SRC-01: 30/51 (58.8%) selected 5-disease string; 21/51 unaware
+Health Perceptions,Reduced typhoid incidence (self-reported),102 / 150 (68.1%),p. 6 (Table 3),Extrapolated: 344 / 505,SRC-01: bundled in identical 5-disease multi-select (Pattern A=29/29)
+Health Perceptions,Reduced intestinal worms (self-reported),105 / 150 (70.1%),p. 6 (Table 3),Extrapolated: 354 / 505,SRC-01: bundled in identical 5-disease multi-select
+Health Perceptions,Reduced skin infections (self-reported),98 / 150 (65.3%),p. 6 (Table 3),Extrapolated: 330 / 505,SRC-01: bundled in identical 5-disease multi-select
+Health Perceptions,Reduced dengue/malaria (self-reported),56 / 150 (37.4%),p. 6 (Table 3),Extrapolated: 189 / 505,SRC-01: bundled in identical 5-disease multi-select
+Health Perceptions,Children sick less often,132 / 150 (88.1%),p. 6 (Table 3),Extrapolated: 445 / 505,SRC-01: 46/50 applicable (92.0%)
+Health Perceptions,Pregnant/elderly fewer difficulties,123 / 150 (82.2%),p. 6 (Table 3),Extrapolated: 415 / 505,"SRC-01: 46/50 applicable (92.0%, incl. 1 sometimes)"
+Safety & Access,Women/girls feel safer,135 / 150 (90.1%),p. 6 (Table 4),Extrapolated: 455 / 505,SRC-01: 47/50 applicable (94.0%)
+Safety & Access,Accessible for all members,132 / 150 (88.1%),p. 6 (Table 4),Extrapolated: 445 / 505,SRC-01: 44/47 valid (93.6%) or 44/50 applicable (88.0%)
+Community Impact,Cleanliness around home improved,141 / 150 (94.1%),p. 7 (Table 5),Extrapolated: 475 / 505,"SRC-01: 48/50 applicable (96.0%, incl. 2 caveated)"
+Community Impact,Open defecation reduced/stopped,136 / 150 (90.7%),p. 7 (Table 5),Extrapolated: 458 / 505,SRC-01: 46/50 applicable (92.0%)
+Community Impact,Prefer toilet over open areas,139 / 150 (92.9%),p. 7 (Table 5),Extrapolated: 469 / 505,"SRC-01: 48/51 applicable (94.1%, incl. 1 caveated)"
+Community Impact,Would encourage neighbours,138 / 150 (92.1%),p. 7 (Table 5),Extrapolated: 465 / 505,SRC-01: 48/51 applicable (94.1%)
+Infrastructure,Regular water supply available,115 / 150 (76.8%),p. 7 (Table 6),Extrapolated: 388 / 505,SRC-01: 35/47 valid direct/unspecified (74.5%)
+Infrastructure,Requires manual water filling,60 / 150 (40.0%),"p. 7-8 (Table 6, 8)",Extrapolated: 202 / 505,SRC-01: 12/47 valid (25.5%) or 12/52 (23.1%)
+Infrastructure,Toilet condition good,121 / 150 (80.8%),p. 7 (Table 6),Extrapolated: 408 / 505,SRC-01: 43/50 valid (86.0%)
+Infrastructure,Maintenance by women,106 / 150 (70.7%),p. 7 (Table 6),Extrapolated: 357 / 505,SRC-01: 27/44 valid (61.4%); confounded by Pattern A/B
+Technical Issues,Drainage problems,23 / 150 (15.4%),"p. 8-9 (Table 7, 10)",Extrapolated: 78 / 505 (68% Khalavada),"SRC-01: 9/52 (17.3%), 100% in Khalavada"
+Technical Issues,Water leakage (terrace/tank),18 / 150 (12.1%),p. 8 (Table 7),Extrapolated: 61 / 505,"SRC-01: 12/52 (23.1%), 100% in Khalavada"
+Technical Issues,Tile breakage/issues,9 / 150 (5.9%),p. 8 (Table 7),Extrapolated: 30 / 505,SRC-01: captured within hardware issues (n=5 total)
+Technical Issues,Door/lock problems,7 / 150 (4.8%),p. 8 (Table 7),Extrapolated: 24 / 505,SRC-01: 3 explicit door/lock mentions
+Satisfaction,Overall Satisfaction Score (1-5),"Mean 4.21 (SD 1.12, Med 4.0)","p. 11, 17 (Table 13, 15)",84.1% rated 4 or 5 (48.1% + 36.0%),"SRC-01: Mean 4.33 (SD 0.98, Med 5.0); 86.5% rated 4 or 5"
