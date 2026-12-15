@@ -1,0 +1,6 @@
+usability_tier,respondents,mean_satisfaction,median_satisfaction,mean_gap_count,pct_of_sample
+Tier 0: Active Use & No Reported Infrastructure Gaps,25,4.72,5.0,0.0,48.1
+Tier 1: Active Use with Single Minor/Water Barrier,9,4.33,4.0,1.0,17.3
+Tier 2: Active Use with Multiple / Structural Infrastructure Gaps,11,4.55,5.0,2.18,21.2
+Tier 3: Facility Present but Discontinued / Not Used,5,2.8,3.0,2.2,9.6
+Tier 4: No Functional Facility (Unserved / Demolished),2,2.0,2.0,2.0,3.8

@@ -1,0 +1,53 @@
+respondent_id,area_faliya_clean,improvements_needed_raw,additional_comments_raw,matched_theme_codes,has_substantive_issue_text
+PND-001,Khalavada,Water connection or supply,Terrace lickege problem,TH1; TH2,True
+PND-002,Khalavada,Water connection or supply,Water lickege from terrace,TH1; TH2,True
+PND-003,Behind School,Taps,Western toilet required,TH1; TH5,True
+PND-004,Khalavada,Water connection or supply,"Water tank,water lickeg terrace",TH1; TH2,True
+PND-005,Behind School,Taps,,TH1,True
+PND-006,Behind School,Tap inside,Bathroom,TH1; TH6,True
+PND-007,Khalavada,Water connection or supply,"Drainage problem,lickege problem",TH1; TH2; TH3,True
+PND-008,Darbar Gadh,"Taps, western toilets, water tanks",,TH1; TH5,True
+PND-009,Khalavada,"Water connection or supply, Cleaning support, Ligthing, Door/lock repair, Pit/septic tank issue, Ventilation/smell","Open defecation,they have to go at night for washroom , they don't have washroom in there house , have to go far from home ,",TH1; TH3; TH4; TH6; TH7,True
+PND-010,Vachli Fadi,All good,,No Improvement Requested,False
+PND-011,Khalavada,Water connection or supply,Water tank linkage and terrace likage,TH1; TH2,True
+PND-012,Darji Fadi,Complete good,,No Improvement Requested,False
+PND-013,Khalavada,Water connection or supply,Water lickege,TH1; TH2,True
+PND-014,Darji Fadi,Taps required,,TH1,True
+PND-015,Vachli Fadi,No,,No Improvement Requested,False
+PND-016,Khalavada,"Water connection or supply, Door/lock repair","Door issue, tiles issue, water lickege , have to fill water tank",TH1; TH2; TH4,True
+PND-017,Vachli Fadi,,,No Improvement Requested,False
+PND-018,Khalavada,Water connection or supply,"They face problem of drainage,terrace linkage",TH1; TH2; TH3,True
+PND-019,Pepri Fadi,,,No Improvement Requested,False
+PND-020,Khalavada,Water connection or supply,"Terrace linkage, drainage problem",TH1; TH2; TH3,True
+PND-021,Pepri Fadi,,,No Improvement Requested,False
+PND-022,Khalavada,Nothing,Terrace lickage,TH1; TH2,True
+PND-023,Pepri Fadi,,,No Improvement Requested,False
+PND-024,Khalavada,Pit/septic tank issue,"Drainage problem,terrace lickage",TH2; TH3,True
+PND-025,Khalavada,Pit/septic tank issue,Drainage problem,TH3,True
+PND-026,Pepri Fadi,,,No Improvement Requested,False
+PND-027,Darbar Gadh,,,No Improvement Requested,False
+PND-028,Khalavada,Water connection or supply,,TH1,True
+PND-029,Vachli Fadi,,,No Improvement Requested,False
+PND-030,Vachli Fadi,,,No Improvement Requested,False
+PND-031,Khalavada,"Water connection or supply, Door/lock repair, Pit/septic tank issue, Ventilation/smell",Many issues toilet in broken and not in use,TH1; TH3; TH4,True
+PND-032,Vachli Fadi,,,No Improvement Requested,False
+PND-033,Vachli Fadi,,,No Improvement Requested,False
+PND-034,Khalavada,Water connection or supply,,TH1,True
+PND-035,Vachli Fadi,,,No Improvement Requested,False
+PND-036,Khalavada,No,,No Improvement Requested,False
+PND-037,Vachli Fadi,Western toilet required,,TH5,True
+PND-038,Khalavada,Demolished,Demolished,TH4,True
+PND-039,Khalavada,No issues,They have there own institution toilet has drainage problem,TH3,True
+PND-040,Behind School,,,No Improvement Requested,False
+PND-041,Khalavada,"Water connection or supply, Tiles are broken",Tiles are broken water lickage,TH1; TH2; TH4,True
+PND-042,Behind School (Coat),,,No Improvement Requested,False
+PND-043,Motu Gaam,Western toilet needed,,TH5,True
+PND-044,Motu Gaam,Cleaning support,,TH6,True
+PND-045,Khalavada,"Water connection or supply, Pit/septic tank issue","They have there on toilet , institut toilet has drainage problem",TH1; TH3,True
+PND-046,Brahman Wadi,,,No Improvement Requested,False
+PND-047,Ainya Awas (Mata Temple),,,No Improvement Requested,False
+PND-048,Khalavada,No,Personal toilet,No Improvement Requested,False
+PND-049,Bagicho,Taps inside,,TH1,True
+PND-050,Wadia Wash,,,No Improvement Requested,False
+PND-051,Wadia Wash,,,No Improvement Requested,False
+PND-052,Wadia Wash,,,No Improvement Requested,False
