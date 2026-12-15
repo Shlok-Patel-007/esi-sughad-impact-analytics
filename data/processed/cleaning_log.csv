@@ -1,0 +1,99 @@
+﻿step,column,rule_type,raw_pattern,cleaned_value,affected_records,justification
+standardise_columns,timestamp_raw,Header Standardisation,Timestamp,timestamp_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,respondent_name_pii,Header Standardisation,Name of respondent ,respondent_name_pii,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,age,Header Standardisation,Age,age,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,gender,Header Standardisation,Gender,gender,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,occupation_raw,Header Standardisation,Occupation,occupation_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,household_size,Header Standardisation,Household size (No of people in the house),household_size,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,area_faliya_raw,Header Standardisation,Area/ Faliya,area_faliya_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,esi_toilet_access_raw,Header Standardisation,Do you have one of the new washrooms built by ESI Sughad (with Treat Solutions)?  ,esi_toilet_access_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,users_count_raw,Header Standardisation,How many people use the new washroom in your household?  ,users_count_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,usage_frequency_raw,Header Standardisation,How often is the washroom used?  ,usage_frequency_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,non_use_reason_raw,Header Standardisation,"If not used regularly, what are the reasons?  ",non_use_reason_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,accessibility_raw,Header Standardisation,"Is the washroom accessible for elderly, children, and women?",accessibility_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,before_defecation_raw,Header Standardisation,"Before toilets were built, where did family members defecate? ",before_defecation_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,cleanliness_improved_raw,Header Standardisation,"Has the cleanliness around your home/village improved?  If yes, in what ways?",cleanliness_improved_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,disease_reduction_raw,Header Standardisation,Have any of the following diseases reduced after toilet construction?  If not aware then choose other,disease_reduction_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,children_less_sick_raw,Header Standardisation,Do children fall sick less often now?  ,children_less_sick_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,pregnant_elderly_diff_raw,Header Standardisation,"For pregnant women or elderly, has using the new toilet reduced difficulties?",pregnant_elderly_diff_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,water_supply_raw,Header Standardisation,Do you have regular water supply for the toilet?  ,water_supply_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,maintenance_role_raw,Header Standardisation,Who mainly maintains/cleans the toilet?  ,maintenance_role_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,toilet_condition_raw,Header Standardisation,What is the current condition of the toilet?  ,toilet_condition_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,women_safety_raw,Header Standardisation,Do women and girls feel safer using the toilet compared to open areas?  ,women_safety_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,open_defecation_change_raw,Header Standardisation,Has open defecation reduced or stopped in your family?  If yes how much?,open_defecation_change_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,toilet_preference_raw,Header Standardisation,Do you now prefer using the toilet over going outside?  ,toilet_preference_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,encourage_neighbours_raw,Header Standardisation,Would you encourage neighbours to use toilets regularly?  ,encourage_neighbours_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,improvements_needed_raw,Header Standardisation,What improvements does the toilet need?  ,improvements_needed_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,satisfaction_score,Header Standardisation,Overall satisfaction with ESI Sughad’s toilet facility  ,satisfaction_score,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,additional_comments_raw,Header Standardisation,Additional comments or suggestions  ,additional_comments_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,asha_disease_reduction_raw,Header Standardisation,"(Optional): For ASHA Workers, Have you seen a reduction in sanitation-related diseases?  ",asha_disease_reduction_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,asha_pct_reduction_raw,Header Standardisation,What percentage reduction do you estimate in diarrhoea/typhoid cases?  ,asha_pct_reduction_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,asha_maintenance_raw,Header Standardisation,Are families maintaining the toilets properly?  ,asha_maintenance_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+standardise_columns,asha_challenges_raw,Header Standardisation,Challenges faced while promoting toilet usage:  ,asha_challenges_raw,52,Trimmed trailing spaces and mapped to SQL/Python-safe snake_case.
+trim_string_values,respondent_name_pii,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,6,Removed extraneous spaces from survey form entries.
+trim_string_values,gender,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,9,Removed extraneous spaces from survey form entries.
+trim_string_values,occupation_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,5,Removed extraneous spaces from survey form entries.
+trim_string_values,area_faliya_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,4,Removed extraneous spaces from survey form entries.
+trim_string_values,esi_toilet_access_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,4,Removed extraneous spaces from survey form entries.
+trim_string_values,users_count_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,7,Removed extraneous spaces from survey form entries.
+trim_string_values,usage_frequency_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,22,Removed extraneous spaces from survey form entries.
+trim_string_values,non_use_reason_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,20,Removed extraneous spaces from survey form entries.
+trim_string_values,accessibility_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,18,Removed extraneous spaces from survey form entries.
+trim_string_values,before_defecation_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,2,Removed extraneous spaces from survey form entries.
+trim_string_values,cleanliness_improved_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,16,Removed extraneous spaces from survey form entries.
+trim_string_values,disease_reduction_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,19,Removed extraneous spaces from survey form entries.
+trim_string_values,children_less_sick_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,18,Removed extraneous spaces from survey form entries.
+trim_string_values,pregnant_elderly_diff_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,18,Removed extraneous spaces from survey form entries.
+trim_string_values,water_supply_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,20,Removed extraneous spaces from survey form entries.
+trim_string_values,maintenance_role_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,22,Removed extraneous spaces from survey form entries.
+trim_string_values,toilet_condition_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,19,Removed extraneous spaces from survey form entries.
+trim_string_values,women_safety_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,17,Removed extraneous spaces from survey form entries.
+trim_string_values,open_defecation_change_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,21,Removed extraneous spaces from survey form entries.
+trim_string_values,toilet_preference_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,18,Removed extraneous spaces from survey form entries.
+trim_string_values,encourage_neighbours_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,16,Removed extraneous spaces from survey form entries.
+trim_string_values,improvements_needed_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,7,Removed extraneous spaces from survey form entries.
+trim_string_values,additional_comments_raw,Whitespace Normalisation,Leading/trailing spaces,Trimmed string,16,Removed extraneous spaces from survey form entries.
+deidentify_records,respondent_name_pii,PII Removal,Full respondent names (52 rows),Dropped; replaced by respondent_id (PND-001..PND-052),52,Non-negotiable Rule 14: Never publish respondent names or PII.
+deidentify_records,timestamp_raw,Quasi-Identifier Generalisation,Exact HH:MM:SS timestamp,survey_date + interview_order,52,Reduced re-identification risk while preserving collection sequence.
+drop_asha_columns,asha_disease_reduction_raw,Non-Applicable Module Removal,100% blank (52/52 missing),Dropped from household analytical table,52,ASHA-worker optional section is not applicable to household respondents.
+drop_asha_columns,asha_pct_reduction_raw,Non-Applicable Module Removal,100% blank (52/52 missing),Dropped from household analytical table,52,ASHA-worker optional section is not applicable to household respondents.
+drop_asha_columns,asha_maintenance_raw,Non-Applicable Module Removal,100% blank (52/52 missing),Dropped from household analytical table,52,ASHA-worker optional section is not applicable to household respondents.
+drop_asha_columns,asha_challenges_raw,Non-Applicable Module Removal,100% blank (52/52 missing),Dropped from household analytical table,52,ASHA-worker optional section is not applicable to household respondents.
+clean_geography,area_faliya_clean,Spelling Standardisation,Khalvada,Khalavada,3,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Khulvada,Khalavada,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Kalvada,Khalavada,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Khalwad,Khalavada,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Vachli fadi,Vachli Fadi,8,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Vachli fari,Vachli Fadi,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Behind school,Behind School,4,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Behind school coat,Behind School (Coat),1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Pepri walo fariyo,Pepri Fadi,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Pepri wali fadi,Pepri Fadi,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Pepri wala fariya,Pepri Fadi,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Pepri fari,Pepri Fadi,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Wadia wash,Wadia Wash,3,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Motu gaam,Motu Gaam,2,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Darbar ghar,Darbar Gadh,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Darbar  gad,Darbar Gadh,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Darji vadi,Darji Fadi,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Darji fadi,Darji Fadi,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Brahmn wadi,Brahman Wadi,1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_geography,area_faliya_clean,Spelling Standardisation,Ainya awas jonanyo mata temple,Ainya Awas (Mata Temple),1,Unified phonetic/typographical spelling variants of the same village faliya.
+clean_occupation,occupation_clean,Category & Typo Standardisation,Farmer,Farmer / Farming [Agriculture],10,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,Farming,Farmer / Farming [Agriculture],8,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,Framer,Farmer / Farming [Agriculture],1,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,Frmer,Farmer / Farming [Agriculture],1,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,Housewife,Homemaker / Housework [Homemaker],8,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,House wife,Homemaker / Housework [Homemaker],1,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,House work,Homemaker / Housework [Homemaker],7,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,Farming and housework,Homemaker & Farming [Mixed (Agriculture & Homemaker)],1,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,Housewife farmer,Homemaker & Farming [Mixed (Agriculture & Homemaker)],1,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,Retirement,Retired [Retired],7,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,Retirement tailor,Retired (Tailor) [Retired],1,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,Vet,Veterinary Worker [Skilled / Service],1,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,Laberwork,Labourer [Manual Labour],1,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_occupation,occupation_clean,Category & Typo Standardisation,Studying,Student [Student],1,"Standardised typos (Framer, Frmer, Laberwork) and spacing variants."
+clean_sanitation_access_and_usage,toilet_ownership_typology,Typology Derivation,esi_toilet_access_raw + before_defecation_raw + comments,5-level typology,52,"Separated ESI-only, ESI+Own, Demolished, Personal-only, and No-toilet respondents."
+clean_infrastructure_and_accessibility,"water_supply_clean, toilet_condition_clean, accessibility_clean",Validity Separation & Issue Flagging,Merged text & sentinel entries,Valid / Not Applicable / Ambiguous + binary defect flags,52,Separated non-applicable/sentinel text and captured leakage/drainage/water-fill barriers.
+clean_gender_safety_and_perceptions,"maintenance_role_clean, perception columns",Standardisation & Bias Flagging,"Typo fixes (Fenale, Hoses members) + sentinel separation + enumerator pattern",Valid / Valid (Caveated) / Not Applicable / Ambiguous,52,Preserved ambiguous 'Yes' maintenance entries and flagged enumerator phrasing divergence.
+flag_inconsistent_combinations,consistency_flag,Cross-Column Logical Validation,Multi-column logical checks,11 rows flagged,11,Non-negotiable Rules 4 & 15: Flagged inconsistencies transparently without silent coercion.
